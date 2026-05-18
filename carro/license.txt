@@ -1,0 +1,11 @@
+Model Information:
+* title:	1987 Porsche 962C
+* source:	https://sketchfab.com/3d-models/1987-porsche-962c-0d004d9c0c354e4293ceafa23944dd5c
+* author:	OUTPISTON (https://sketchfab.com/outpiston)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "1987 Porsche 962C" (https://sketchfab.com/3d-models/1987-porsche-962c-0d004d9c0c354e4293ceafa23944dd5c) by OUTPISTON (https://sketchfab.com/outpiston) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)

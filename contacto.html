@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | OneDayProds</title>
+
+    <link rel="stylesheet" href="contacto.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <div class="menu container">
+
+        <a href="index.html" class="logo">
+            <img src="img/logo.png.jpg" alt="logo">
+        </a>
+
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mantenimiento.html">Servicios</a></li>
+                <li><a href="mantenimiento.html">Vehículos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+
+<section class="hero-contacto">
+    <h1>Contacto</h1>
+    <p>Estamos aquí para ayudarte a encontrar tu próximo render.</p>
+</section>
+
+
+<section class="contact-container container">
+
+    <div class="contact-form">
+        <h2>Envíanos un mensaje</h2>
+
+        <form action="https://formspree.io/f/xldqwgpg" method="POST">
+            <input type="text" name="nombre" class="campo" placeholder="Nombre completo" required>
+            <input type="email" name="email" class="campo" placeholder="Correo electrónico" required>
+            <input type="text" name="telefono" class="campo" placeholder="Teléfono (opcional)">
+            <textarea name="mensaje" class="campo" placeholder="Escribe tu mensaje" rows="6" required></textarea>
+            <button type="submit" class="btn-2">Enviar mensaje</button>
+        </form>
+    </div>
+
+    <div class="contact-info">
+        <h2>Información</h2>
+
+        <p><strong>Dirección:</strong> Av. Central #123, CDMX</p>
+        <p><strong>Teléfono:</strong> (+52) 56 5537 9206</p>
+        <p><strong>Email:</strong> ventas@onedayprods.com</p>
+
+        <h3>Horario</h3>
+        <p>Lunes a Viernes: 9:00 AM - 7:00 PM</p>
+        <p>Sábado: 10:00 AM - 5:00 PM</p>
+        <p>Domingo: Cerrado</p>
+
+        <h3>Síguenos</h3>
+        <p>@onedayprods</p>
+    </div>
+
+</section>
+
+<footer class="footer-2">
+    <p>© onedayprods — Todos los derechos reservados</p>
+</footer>
+
+<script src="contacto.js"></script>
+
+</body>
+</html>

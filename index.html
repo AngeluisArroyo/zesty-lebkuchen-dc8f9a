@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OneDayProds</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="img/logo.png.jpg" type="image/png" />
+</head>
+<body>
+    <header class="header">
+    <div class="menu container">
+        <a href="#" class="logo"><img src="img/logo.png.jpg" alt="logo"></a>
+        <input type="checkbox" id="menu" />
+        <label for="menu">
+            <img src="img/menu.png" class="menu-icono" alt="Menú">
+        </label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="mantenimiento.html">Servicios</a></li>
+                <li><a href="mantenimiento.html">Vehículos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="header-content container">
+        <div class="header-txt">
+            <h1>OneDayProds</h1>
+            <p>
+                Concesionaria especializada en autos nuevos y seminuevos. 
+                Ofrecemos vehículos certificados, financiamiento flexible y servicio automotriz profesional. 
+                Nuestro compromiso es brindarte seguridad, calidad y confianza en cada compra.
+            </p>
+            <a href="pdf/04-Autos.pdf" class="btn-1">Ver catálogo</a>
+        </div>
+    </div>
+</header>
+
+
+<section class="direction container"> 
+    <p>CDMX, México</p>
+    <p>(+52) 56 5537 9206</p>
+    <p>ventas@onedayprods.com</p>
+    <p>@onedayprods</p>
+</section>
+
+<section class="pon container">
+    <div class="pon-img">
+        <model-viewer src="carro/scene.gltf"
+        camera-controls
+        auto-rotate></model-viewer>
+        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    </div>
+
+    <div class="pon-text">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            Somos una agencia automotriz con años de experiencia en la venta,
+            mantenimiento y asesoría de autos. Nuestro equipo está capacitado 
+            para ayudarte a elegir el vehículo ideal según tus necesidades, 
+            presupuesto y estilo de vida.
+        </p>
+        <a href="#" class="btn-1">Más información</a>
+    </div>
+</section>
+
+<main class="informacion container">
+    <div class="information-1"><h3>250+</h3><p>Proyectos</p></div>
+    <div class="information-1"><h3>120+</h3><p>Clientes satisfechos</p></div>
+    <div class="information-1"><h3>85+</h3><p>Animaciones</p></div>
+    <div class="information-1"><h3>50+</h3><p>Renders</p></div>
+</main>
+
+
+<section class="servicios container">
+    <div class="servicio-1">
+        <span class="texto">01</span>
+        <h3>Render Arquitectónico</h3>
+        <p>Visualización realista para proyectos inmobiliarios.</p>
+    </div>
+
+    <div class="servicio-2">
+        <span class="texto">02</span>
+        <h3>Animación de Producto</h3>
+        <p>Muestra tu producto con detalle y estilo.</p>
+    </div>
+
+    <div class="servicio-3">
+        <span class="texto">03</span>
+        <h3>VFX para Video</h3>
+        <p>Efectos visuales que impresionan.</p>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content container">
+
+        <div class="footer-form">
+            <h2>Contáctanos</h2>
+
+            <form action="https://formspree.io/f/xldqwgpg" method="POST">
+
+                <input type="text" name="nombre" placeholder="Nombre" class="campo" required>
+                <input type="email" name="email" placeholder="Correo" class="campo" required>
+                <textarea name="mensaje" class="campo" cols="30" rows="5" placeholder="Mensaje" required></textarea>
+                <input type="submit" value="Enviar" class="btn-2">
+
+            </form>
+        </div>
+
+        <div class="footer-info">
+            <p><strong>Teléfono:</strong> (+52) 56 5537 9206</p>
+            <p><strong>Email:</strong> ventas@onedayprods.com</p>
+
+            <div class="footer-logo">
+                <model-viewer src="lowpoly_firefly/scene.gltf"
+                    camera-controls
+                    auto-rotate
+                    style="width: 250px; height: 250px;">
+                </model-viewer>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-2">
+        <p>© OneDayProds — Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<script src="app.js"></script>
+
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</body>
+</html>

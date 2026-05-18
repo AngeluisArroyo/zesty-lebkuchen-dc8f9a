@@ -1,0 +1,761 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: 'Bebas Neue', cursive;
+    background-color: #090800;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ),
+    url("img/reactor.png.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    z-index: 100;
+}
+
+.logo img {
+    height: 58px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.logo {
+    color: #FFFDFC;
+    font-size: 25px;
+}
+
+.navbar ul {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    position: relative;
+}
+
+.navbar ul li a {
+    font-size: 20px;
+    padding: 20px;
+    color: #FFFDFC;
+    display: block;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #cc0000;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 40px;
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+.header-content {
+    width: 100%;
+    padding: 100px 20px 50px;
+}
+
+.header-txt {
+    width: 100%;
+    max-width: 700px;
+}
+
+.header-txt h1 {
+    font-size: 105px;
+    line-height: 1.1;
+    color: #FFFDFC;
+    margin-bottom: 20px;
+}
+
+.header-txt p {
+    font-size: 18px;
+    color: #E0E0E0;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.btn-1 {
+    display: inline-block;
+    padding: 11px 45px;
+    background-color: #cc0000;
+    color: #FEFCFB;
+    border-radius: 25px;
+    font-size: 22px;
+    transition: background-color 0.3s;
+}
+
+.btn-1:hover {
+    background-color: #af1010;
+}
+
+.direction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.direction p {
+    color: #FEFCFB;
+    font-size: 16px; 
+}
+
+.pon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 100px 20px;
+}
+
+.pon-img,
+.pon-text {
+    width: 50%;
+}
+
+.pon-img model-viewer {
+    width: 100%;
+    height: 500px;
+}
+
+.pon-text {
+    text-align: right;
+}
+
+.pon-text h2 {
+    font-size: 70px;
+    color: #FEFCFB;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.pon-text p {
+    font-size: 18px;
+    color: #E0E0E0;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.informacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.information-1 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.information-1 h3 {
+    font-size: 70px;
+    color: #E0E0E0;
+    line-height: 1;
+}
+
+.information-1 p {
+    font-size: 16px;
+    color: #FEFCFB;
+}
+
+.servicios {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px; 
+    text-align: center;    
+    flex-wrap: wrap;    
+    padding: 60px 20px;
+}
+
+.servicio-1,
+.servicio-2,
+.servicio-3 {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    width: 100%;
+    max-width: 350px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.servicio-1:hover,
+.servicio-2:hover,
+.servicio-3:hover {
+    transform: translateY(-10px);
+}
+
+.servicio-1{
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("img/carro\ trans.png");
+}
+
+.servicio-2{
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("img/reactor.png.jpg");
+}
+
+.servicio-3 {
+    background-image: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("img/reactor.png.jpg");
+}
+
+.servicios h3 {
+    font-size: 28px;
+    margin: 10px 0;
+    color: white;
+}
+
+.servicios p {
+    font-size: 16px;
+    color: white;
+    line-height: 1.5;
+}
+
+.servicios .texto {
+    font-size: 40px;
+    font-weight: bold;
+    color: #ff0000; 
+    margin-bottom: 20px;
+}
+
+.footer {
+    background-color: #111;
+    color: #fff;
+    padding: 60px 20px 30px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.footer-form h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #ff0000;
+}
+
+.footer-form form .campo {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+}
+
+.footer-form form .campo::placeholder {
+    color: #aaa;
+}
+
+.footer-form form .btn-2 {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.footer-form form .btn-2:hover {
+    background-color: #e60000;
+}
+
+.footer-info {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-info p {
+    font-size: 16px;
+    color: #ccc;
+    margin: 5px 0;
+}
+
+.footer-logo {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-logo model-viewer {
+    width: 250px;
+    height: 250px;
+}
+
+.footer-2 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #888;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+
+@media (max-width: 1024px) {
+    .header-txt h1 {
+        font-size: 70px;
+    }
+
+    .header-txt p {
+        font-size: 16px;
+    }
+
+    .pon {
+        gap: 40px;
+        padding: 80px 20px;
+    }
+
+    .pon-text h2 {
+        font-size: 55px;
+    }
+
+    .pon-img model-viewer {
+        height: 400px;
+    }
+
+    .information-1 h3 {
+        font-size: 55px;
+    }
+
+    .servicios {
+        gap: 30px;
+    }
+
+    .servicio-1,
+    .servicio-2,
+    .servicio-3 {
+        max-width: 300px;
+        height: 450px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    /* Menú hamburguesa */
+    .menu {
+        padding: 10px 20px;
+    }
+
+    .menu label {
+        display: block;
+        cursor: pointer;
+        z-index: 1000;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 70%;
+        max-width: 300px;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.98);
+        transition: left 0.3s ease;
+        z-index: 999;
+        padding-top: 80px;
+    }
+
+    #menu:checked ~ .navbar {
+        left: 0;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .navbar ul li {
+        width: 100%;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .navbar ul li a {
+        padding: 15px 20px;
+        text-align: left;
+        width: 100%;
+    }
+
+    /* Header */
+    .header {
+        min-height: 60vh;
+    }
+
+    .header-content {
+        padding: 80px 20px 40px;
+    }
+
+    .header-txt {
+        width: 100%;
+        text-align: center;
+    }
+
+    .header-txt h1 {
+        font-size: 50px;
+        margin-bottom: 15px;
+    }
+
+    .header-txt p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .btn-1 {
+        font-size: 18px;
+        padding: 10px 35px;
+    }
+
+    /* Dirección */
+    .direction {
+        flex-direction: column;
+        gap: 15px;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .direction p {
+        font-size: 15px;
+    }
+
+    /* Sección "Sobre Nosotros" */
+    .pon {
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 40px;
+    }
+
+    .pon-img,
+    .pon-text {
+        width: 100%;
+    }
+
+    .pon-img model-viewer {
+        height: 350px;
+    }
+
+    .pon-text {
+        text-align: center;
+    }
+
+    .pon-text h2 {
+        font-size: 45px;
+        margin-bottom: 15px;
+    }
+
+    .pon-text p {
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    /* Información - Estadísticas */
+    .informacion {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 25px;
+    }
+
+    .information-1 {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .information-1 h3 {
+        font-size: 50px;
+    }
+
+    .information-1 p {
+        font-size: 16px;
+    }
+
+    /* Servicios */
+    .servicios {
+        padding: 40px 20px;
+        gap: 25px;
+    }
+
+    .servicio-1,
+    .servicio-2,
+    .servicio-3 {
+        max-width: 100%;
+        height: 400px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-form,
+    .footer-info {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .footer-form h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .footer-info {
+        text-align: center;
+    }
+
+    .footer-logo model-viewer {
+        width: 200px;
+        height: 200px;
+    }
+
+    .footer-2 {
+        margin-top: 30px;
+        font-size: 13px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .logo img {
+        height: 45px;
+    }
+
+    .header {
+        min-height: 50vh;
+    }
+
+    .header-txt h1 {
+        font-size: 38px;
+        line-height: 1.2;
+    }
+
+    .header-txt p {
+        font-size: 14px;
+    }
+
+    .btn-1 {
+        font-size: 16px;
+        padding: 10px 25px;
+    }
+
+    .direction p {
+        font-size: 14px;
+    }
+
+    .pon {
+        padding: 40px 15px;
+        gap: 30px;
+    }
+
+    .pon-img model-viewer {
+        height: 280px;
+    }
+
+    .pon-text h2 {
+        font-size: 35px;
+    }
+
+    .pon-text p {
+        font-size: 14px;
+    }
+
+    .informacion {
+        padding: 30px 15px;
+    }
+
+    .information-1 h3 {
+        font-size: 40px;
+    }
+
+    .information-1 p {
+        font-size: 14px;
+    }
+
+    .servicios {
+        padding: 30px 15px;
+    }
+
+    .servicio-1,
+    .servicio-2,
+    .servicio-3 {
+        height: 350px;
+    }
+
+    .servicios h3 {
+        font-size: 24px;
+    }
+
+    .servicios p {
+        font-size: 14px;
+    }
+
+    .servicios .texto {
+        font-size: 35px;
+    }
+
+    .footer {
+        padding: 30px 15px 20px;
+    }
+
+    .footer-form h2 {
+        font-size: 22px;
+    }
+
+    .footer-form form .campo {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .footer-info p {
+        font-size: 14px;
+    }
+
+    .footer-logo model-viewer {
+        width: 180px;
+        height: 180px;
+    }
+
+    .footer-2 {
+        font-size: 12px;
+    }
+}
+
+
+
+@media (max-height: 500px) and (orientation: landscape) {
+    .header {
+        min-height: 100vh;
+    }
+
+    .header-txt h1 {
+        font-size: 45px;
+    }
+
+    .header-txt p {
+        font-size: 14px;
+    }
+
+
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.btn-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #cc0000;
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,.4);
+    transition: transform .3s;
+}
+
+.btn-top:hover {
+    transform: scale(1.1);
+}
